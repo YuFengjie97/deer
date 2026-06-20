@@ -13,7 +13,7 @@ type GridMap = Map<string, {
 }>
 
 const GridSize = .3
-const DirSize = 6
+const DirSize = 3
 
 
 function getSamleRes(mesh: THREE.Mesh, sampleCount: number){

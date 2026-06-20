@@ -1,19 +1,7 @@
-# threejs-vite-template
+# deer
 
-> A native Three.js template built with Vite and TypeScript
 
 ![preview](./docs/1.png)
 
-```
-pnpm run dev
-```
-
-- support githupPage depoly
-set `.env.production` `VITE_BASE_URL` to your repo name
-*THEN*
-```
-pnpm run depoly
-```
-
-- use three/webgpu by default
-<!-- - use `tsl-uniform-ui-vite-plugin` auto generate uniform value pane -->
+表面取样点
+然后分成格子,分方向,再遍历方向长度,判断链接
