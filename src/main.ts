@@ -4,6 +4,7 @@ import * as THREE from 'three'
 import {setEnv} from './world/envMap'
 import GlowCrystal from './world/glowCrystal'
 import { setLight } from './world/light'
+import Deer from './world/Deer'
 
 
 
@@ -17,5 +18,6 @@ import { setLight } from './world/light'
   setLight()
   setEnv()
 
-  GlowCrystal()
+  // GlowCrystal()
+  await Deer()
 })()
